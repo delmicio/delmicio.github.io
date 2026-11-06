@@ -5,13 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#14110e">
   <title>Emanuel Aguirre, PHP &amp; Laravel Developer</title>
-  <meta name="description" content="PHP and Laravel backend developer in Spain, keeping production platforms reliable for over a decade.">
+  <meta name="description" content="PHP and Laravel backend developer in Spain. Over a decade of PHP: API integrations, legacy migrations and AI-assisted development with coding agents.">
+  <link rel="canonical" href="https://emanuel.com.ar/">
   <meta name="author" content="Jesus Emanuel Aguirre">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Emanuel Aguirre, PHP &amp; Laravel Developer">
-  <meta property="og:description" content="PHP and Laravel backend developer in Spain, keeping production platforms reliable for over a decade.">
-  <meta property="og:url" content="https://emanuel.com.ar">
+  <meta property="og:description" content="PHP and Laravel backend developer in Spain. Over a decade of PHP: API integrations, legacy migrations and AI-assisted development with coding agents.">
+  <meta property="og:url" content="https://emanuel.com.ar/">
+  <meta property="og:image" content="https://emanuel.com.ar/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Emanuel Aguirre, PHP &amp; Laravel Developer">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://emanuel.com.ar/og-image.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Emanuel Aguirre",
+    "alternateName": "Jesus Emanuel Aguirre",
+    "url": "https://emanuel.com.ar",
+    "jobTitle": "PHP & Laravel Developer",
+    "address": { "@type": "PostalAddress", "addressCountry": "ES" },
+    "sameAs": [
+      "https://www.linkedin.com/in/ema-dev",
+      "https://github.com/delmicio"
+    ]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -235,6 +257,8 @@ h1, h2, h3 { font-weight: 400; text-transform: uppercase; line-height: 1.02; col
 .tools-lbl { font-size: var(--text-meta); font-weight: 500; color: var(--color-muted); }
 
 /* about: the statement and its paragraphs, one size */
+.agents-intro { grid-column: 1 / 9; max-width: 58ch; margin-bottom: var(--space-2xl); font-size: var(--text-proof); line-height: 1.5; }
+.agents-example { grid-column: 1 / 9; max-width: 58ch; margin-top: var(--space-2xl); font-size: var(--text-proof); line-height: 1.5; }
 .about .statement { grid-column: 1 / 8; font-size: var(--text-statement); max-width: 13ch; }
 .about-prose { grid-column: 8 / 13; align-self: start; display: grid; gap: var(--space-lg); }
 .about-prose > p { max-width: 46ch; font-size: var(--text-proof); line-height: 1.5; }
@@ -274,7 +298,7 @@ html:lang(es) h2, html:lang(es) h3 { line-height: 1.1; }
 @media (max-width: 60rem) {
   :root { --nav-h: 68px; }
   .nav-more { display: none; }
-  .record-head, .about .statement, .about-prose, .close-main, .facts { grid-column: 1 / -1; }
+  .record-head, .agents-intro, .agents-example, .about .statement, .about-prose, .close-main, .facts { grid-column: 1 / -1; }
   .record li { grid-template-columns: auto minmax(0, 1fr); column-gap: var(--space-lg); row-gap: var(--space-md); }
   .record li::before { grid-column: 1 / 2; }
   .record h3 { grid-column: 2 / 3; }
@@ -326,6 +350,7 @@ html:lang(es) h2, html:lang(es) h3 { line-height: 1.1; }
       <a class="wordmark" href="#top" aria-label="Emanuel Aguirre, home" data-i18n-aria="nav.home">Emanuel Aguirre</a>
       <div class="nav-right">
         <a class="link nav-work" href="#work" data-i18n="nav.work">Work</a>
+        <a class="link nav-more" href="#agents" data-i18n="nav.agents">Agents</a>
         <a class="link nav-more" href="#about" data-i18n="nav.about">About</a>
         <a class="link nav-more" href="#stack" data-i18n="nav.stack">Stack</a>
         <div class="lang" role="group" aria-label="Language" data-i18n-aria="nav.language">
@@ -342,7 +367,7 @@ html:lang(es) h2, html:lang(es) h3 { line-height: 1.1; }
       <div class="container">
         <h1 class="wipe" data-i18n="hero.headline" data-i18n-html><span>Software that</span><span>stays <span class="hot">calm</span></span><span>in production.</span></h1>
         <div class="hero-foot">
-          <p class="lead" data-i18n="hero.lead">I’m Emanuel Aguirre. Over a&nbsp;decade of PHP, now from Spain.</p>
+          <p class="lead" data-i18n="hero.lead">I’m Emanuel Aguirre. Over a&nbsp;decade of PHP, now also directing coding agents. Based in&nbsp;Spain.</p>
           <div class="actions">
             <a class="btn btn--primary" href="mailto:aguirre@emanuel.com.ar" rel="noopener" data-i18n="hero.cta_primary">Start a conversation</a>
             <a class="btn btn--secondary" href="#work" data-i18n="hero.cta_secondary">Browse work</a>
@@ -482,6 +507,36 @@ html:lang(es) h2, html:lang(es) h3 { line-height: 1.1; }
       </div>
     </section>
 
+    <section class="section" id="agents" aria-labelledby="agents-title">
+      <div class="container grid">
+        <h2 class="head record-head" id="agents-title" data-i18n="agents.title">Agents implement. I decide what ships.</h2>
+        <p class="agents-intro" data-i18n="agents.intro">AI-assisted development is part of my daily work, with coding agents like Claude Code, Codex and Cursor. I set the requirements and stay responsible for the result.</p>
+        <ol class="record">
+          <li>
+            <h3 data-i18n="agents.h1">Real context first</h3>
+            <p data-i18n="agents.d1">I point the agent at the file, ticket, log or failing test, not at a vague idea.</p>
+          </li>
+          <li>
+            <h3 data-i18n="agents.h2">Limits before autonomy</h3>
+            <p data-i18n="agents.d2">Read-only or draft by default. Anything irreversible waits for my approval.</p>
+          </li>
+          <li>
+            <h3 data-i18n="agents.h3">A second review</h3>
+            <p data-i18n="agents.d3">A separate agent reviews the work, and I decide what ships.</p>
+          </li>
+          <li>
+            <h3 data-i18n="agents.h4">Evidence over summaries</h3>
+            <p data-i18n="agents.d4">I check the raw output, not just the agent’s own report.</p>
+          </li>
+          <li>
+            <h3 data-i18n="agents.h5">What I’m getting better at</h3>
+            <p data-i18n="agents.d5">Automating this loop so my own review goes to the riskiest changes.</p>
+          </li>
+        </ol>
+        <p class="agents-example" data-i18n="agents.example" data-i18n-html>Example: <a class="link" href="https://github.com/delmicio/pi-prompt-improve" rel="noopener">Pi Prompt Improver</a>, an open-source extension for the Pi coding agent. It rewrites an unsent prompt, shows a preview and never submits it for you. Built by coding agents; I defined the features and tested it by hand.</p>
+      </div>
+    </section>
+
     <section class="section about" id="about" aria-labelledby="about-title">
       <div class="container grid">
         <h2 class="statement" id="about-title" data-i18n="about.title">A slow page is a missed lesson.</h2>
@@ -562,7 +617,7 @@ html:lang(es) h2, html:lang(es) h3 { line-height: 1.1; }
       <div class="container grid">
         <div class="close-main">
           <h2 class="head" id="contact-title" data-i18n="contact.headline">Tell me what needs to stay calm.</h2>
-          <p class="lead" data-i18n="contact.lead">Open to backend roles around education, performance and platform reliability. Best reached by email.</p>
+          <p class="lead" data-i18n="contact.lead">Available now for remote backend roles: API integrations, legacy migrations and platform reliability. Best reached by email.</p>
           <div class="actions">
             <a class="btn btn--primary" href="mailto:aguirre@emanuel.com.ar" rel="noopener">aguirre@emanuel.com.ar</a>
             <a class="btn btn--secondary" href="https://www.linkedin.com/in/ema-dev" rel="noopener">LinkedIn</a>
@@ -617,17 +672,18 @@ html:lang(es) h2, html:lang(es) h3 { line-height: 1.1; }
       var translations = {
         en: {
           'meta.title': 'Emanuel Aguirre, PHP & Laravel Developer',
-          'meta.description': 'PHP and Laravel backend developer in Spain, keeping production platforms reliable for over a decade.',
+          'meta.description': 'PHP and Laravel backend developer in Spain. Over a decade of PHP: API integrations, legacy migrations and AI-assisted development with coding agents.',
           'skip': 'Skip to content',
           'nav.home': 'Emanuel Aguirre, home',
           'nav.language': 'Language',
           'nav.english': 'English',
           'nav.spanish': 'Spanish',
           'nav.work': 'Work',
+          'nav.agents': 'Agents',
           'nav.about': 'About',
           'nav.stack': 'Stack',
           'hero.headline': '<span>Software that</span><span>stays <span class="hot">calm</span></span><span>in production.</span>',
-          'hero.lead': 'I’m Emanuel Aguirre. Over a decade of PHP, now from Spain.',
+          'hero.lead': 'I’m Emanuel Aguirre. Over a decade of PHP, now also directing coding agents. Based in Spain.',
           'hero.cta_primary': 'Start a conversation',
           'hero.cta_secondary': 'Browse work',
           'style.title': 'Principles I can point to.',
@@ -663,6 +719,19 @@ html:lang(es) h2, html:lang(es) h3 { line-height: 1.1; }
           'role.ss.where': 'Córdoba, Argentina',
           'role.ss.title': 'Full-Stack Web Developer',
           'role.ss.body': 'Owned the full web stack of an online Spanish-language school.',
+          'agents.title': 'Agents implement. I decide what ships.',
+          'agents.intro': 'AI-assisted development is part of my daily work, with coding agents like Claude Code, Codex and Cursor. I set the requirements and stay responsible for the result.',
+          'agents.h1': 'Real context first',
+          'agents.d1': 'I point the agent at the file, ticket, log or failing test, not at a vague idea.',
+          'agents.h2': 'Limits before autonomy',
+          'agents.d2': 'Read-only or draft by default. Anything irreversible waits for my approval.',
+          'agents.h3': 'A second review',
+          'agents.d3': 'A separate agent reviews the work, and I decide what ships.',
+          'agents.h4': 'Evidence over summaries',
+          'agents.d4': 'I check the raw output, not just the agent’s own report.',
+          'agents.h5': 'What I’m getting better at',
+          'agents.d5': 'Automating this loop so my own review goes to the riskiest changes.',
+          'agents.example': 'Example: <a class="link" href="https://github.com/delmicio/pi-prompt-improve" rel="noopener">Pi Prompt Improver</a>, an open-source extension for the Pi coding agent. It rewrites an unsent prompt, shows a preview and never submits it for you. Built by coding agents; I defined the features and tested it by hand.',
           'about.title': 'A slow page is a missed lesson.',
           'about.p1': 'Most of my career has lived inside education platforms, three supported in production, where students rely on a working live class.',
           'about.p2': 'I work end to end, from Laravel backends to release pipelines, and I am usually the voice naming the trade-offs before scope locks in.',
@@ -686,7 +755,7 @@ html:lang(es) h2, html:lang(es) h3 { line-height: 1.1; }
           'stack.leadership.i4': 'Production support',
           'stack.leadership.i5': 'Cross-functional delivery',
           'contact.headline': 'Tell me what needs to stay calm.',
-          'contact.lead': 'Open to backend roles around education, performance and platform reliability. Best reached by email.',
+          'contact.lead': 'Available now for remote backend roles: API integrations, legacy migrations and platform reliability. Best reached by email.',
           'about.fact_currently_lbl': 'Specialty',
           'about.fact_currently_val': 'PHP & Laravel',
           'about.fact_based_lbl': 'Based in',
@@ -723,17 +792,18 @@ html:lang(es) h2, html:lang(es) h3 { line-height: 1.1; }
         },
         es: {
           'meta.title': 'Emanuel Aguirre, Desarrollador de PHP y Laravel',
-          'meta.description': 'Desarrollador backend de PHP y Laravel en España, manteniendo plataformas en producción confiables desde hace más de una década.',
+          'meta.description': 'Desarrollador backend PHP y Laravel en España. Más de una década con PHP: integraciones API, migraciones legacy y desarrollo asistido por IA con agentes.',
           'skip': 'Ir al contenido',
           'nav.home': 'Emanuel Aguirre, inicio',
           'nav.language': 'Idioma',
           'nav.english': 'Inglés',
           'nav.spanish': 'Español',
           'nav.work': 'Experiencia',
+          'nav.agents': 'Agentes',
           'nav.about': 'Acerca',
           'nav.stack': 'Stack',
           'hero.headline': '<span>Software que</span><span>mantiene la <span class="hot">calma</span></span><span>en producción.</span>',
-          'hero.lead': 'Soy Emanuel Aguirre. Más de una década con PHP, hoy desde España.',
+          'hero.lead': 'Soy Emanuel Aguirre. Más de una década con PHP, ahora también dirigiendo agentes de programación. Desde España.',
           'hero.cta_primary': 'Iniciar una conversación',
           'hero.cta_secondary': 'Ver experiencia',
           'style.title': 'Principios que puedo demostrar.',
@@ -769,6 +839,19 @@ html:lang(es) h2, html:lang(es) h3 { line-height: 1.1; }
           'role.ss.where': 'Córdoba, Argentina',
           'role.ss.title': 'Full-Stack Web Developer',
           'role.ss.body': 'A cargo de todo el stack web de una escuela online de español.',
+          'agents.title': 'Los agentes implementan. Yo decido qué se publica.',
+          'agents.intro': 'El desarrollo asistido por IA es parte de mi trabajo diario, con agentes de programación como Claude Code, Codex y Cursor. Yo defino los requisitos y respondo por el resultado.',
+          'agents.h1': 'Primero, contexto real',
+          'agents.d1': 'Apunto al agente al archivo, ticket, log o test que falla, no a una idea vaga.',
+          'agents.h2': 'Límites antes que autonomía',
+          'agents.d2': 'Solo lectura o borrador por defecto. Lo irreversible espera mi aprobación.',
+          'agents.h3': 'Una segunda revisión',
+          'agents.d3': 'Otro agente revisa el trabajo, y yo decido qué se publica.',
+          'agents.h4': 'Evidencia antes que resúmenes',
+          'agents.d4': 'Miro la salida real, no solo el informe del propio agente.',
+          'agents.h5': 'En qué estoy mejorando',
+          'agents.d5': 'Automatizar este ciclo para que mi revisión se concentre en los cambios de mayor riesgo.',
+          'agents.example': 'Ejemplo: <a class="link" href="https://github.com/delmicio/pi-prompt-improve" rel="noopener">Pi Prompt Improver</a>, una extensión open source para el agente de programación Pi. Reescribe un prompt sin enviar, muestra una vista previa y nunca lo envía por ti. La construyeron agentes de programación; yo definí las funciones y la probé a mano.',
           'about.title': 'Una página lenta es una lección perdida.',
           'about.p1': 'Mi carrera se ha desarrollado dentro de plataformas educativas, tres mantenidas en producción, donde los estudiantes dependen de una clase en vivo funcionando.',
           'about.p2': 'Trabajo de punta a punta, del backend en Laravel al pipeline de release, y suelo nombrar los trade-offs antes de cerrar el alcance.',
@@ -792,7 +875,7 @@ html:lang(es) h2, html:lang(es) h3 { line-height: 1.1; }
           'stack.leadership.i4': 'Soporte de producción',
           'stack.leadership.i5': 'Entrega cross-funcional',
           'contact.headline': 'Cuéntame qué necesita mantener la calma.',
-          'contact.lead': 'Abierto a roles de backend en educación, rendimiento y confiabilidad de plataformas. La mejor forma de contactarme es por email.',
+          'contact.lead': 'Disponible ahora para roles remotos de backend: integraciones API, migraciones legacy y confiabilidad de plataformas. La mejor forma de contactarme es por email.',
           'about.fact_currently_lbl': 'Especialidad',
           'about.fact_currently_val': 'PHP y Laravel',
           'about.fact_based_lbl': 'Ubicación',

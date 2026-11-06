@@ -1,0 +1,15 @@
+# Emanuel Aguirre
+
+> PHP and Laravel backend developer based in Spain, with over a decade of PHP. Available now for remote contract and full-time backend roles.
+
+- Work: API integrations, legacy migrations, SSO, performance and production support.
+- Migration: owned the move of the Open English Junior platform from an in-house PHP framework to Laravel.
+- AI-assisted development with coding agents like Claude Code, Codex and Cursor. A separate agent reviews the work, and I decide what ships.
+- Languages: Spanish (native), English (advanced).
+
+## Links
+
+- [Website](https://emanuel.com.ar)
+- [LinkedIn](https://www.linkedin.com/in/ema-dev)
+- [GitHub](https://github.com/delmicio)
+- [Email](mailto:aguirre@emanuel.com.ar)
